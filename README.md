@@ -1,89 +1,110 @@
-# China Sourcing & EU Compliance Open-Source Checklists (2026–2027)
+# China Sourcing & EU/UK Compliance Checklists
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Practical **operational checklists** for European & UK importers, Amazon.de FBA sellers, and hardware brands sourcing from China and navigating **EU GPSR (Reg. EU 2023/988)**, **EU PPWR (Reg. EU 2025/40)**, the **EU Battery Passport (Reg. EU 2023/1542 — mandatory Feb 18, 2027)**, and the **EU CBAM (Reg. EU 2023/956 — definitive regime since Jan 1, 2026)**.
+Plain-text field checklists and Mandarin WeChat verification scripts for EU and UK importers buying from Chinese factories (the USCC and workshop scripts also work for US or Australian buyers).
 
-Maintained by **[ZQDesk](https://zqdesk.trade/)** — B2B China Sourcing & EU Compliance Research (`support@zqdesk.trade`). [Verified on G2](https://www.g2.com/products/zqdesk/reviews).
+I'm Ziqian Wang, based in Beijing. I keep my working notes here so importers don't learn China-side compliance traps the hard way after wiring a deposit. All Markdown files in this repo are MIT-licensed and work offline.
 
----
+*Last checked: 2026-12-30*
 
-## What's Included in This Repository
+## Checklists in This Repo
 
-| File | Scope | Best For |
+| File | Scope | When to Use |
 | --- | --- | --- |
-| [`checklists/10-point-china-supplier-preorder-checklist.md`](checklists/10-point-china-supplier-preorder-checklist.md) | 10-point pre-deposit risk audit (USCC, business scope, bank match, lab reports, Incoterms) | Importers before wiring a 30% deposit |
-| [`checklists/uscc-gsxt-verification-cheatsheet.md`](checklists/uscc-gsxt-verification-cheatsheet.md) | 18-digit China USCC (GB 32100-2015 Mod-31) & GSXT factory-vs-trading-company keywords | Spotting disguised trading companies on Alibaba / 1688 |
-| [`checklists/eu-gpsr-2023-988-technical-file-skeleton.md`](checklists/eu-gpsr-2023-988-technical-file-skeleton.md) | Art. 9 / Art. 16 / Art. 19 technical-file folder skeleton & Amazon.de listing check | Preparing clean docs before paying EU RP hourly fees |
-| [`checklists/eu-battery-passport-2027-02-18-checklist.md`](checklists/eu-battery-passport-2027-02-18-checklist.md) | Reg. (EU) 2023/1542 Annex XIII fields & Chinese cell-factory data-collection checklist | LMT (e-bike/e-scooter), EV, and >2 kWh industrial battery importers |
+| [`checklists/10-point-china-supplier-preorder-checklist.md`](checklists/10-point-china-supplier-preorder-checklist.md) | 10-point pre-deposit check (USCC, business scope, bank match, lab reports, Incoterms). | Before wiring a 30% deposit to a new supplier. |
+| [`checklists/uscc-gsxt-verification-cheatsheet.md`](checklists/uscc-gsxt-verification-cheatsheet.md) | 18-digit China USCC (GB 32100-2015 Mod-31) lookup and GSXT factory-vs-trader keywords. | When an Alibaba or 1688 seller claims "direct factory." |
+| [`checklists/eu-gpsr-2023-988-technical-file-skeleton.md`](checklists/eu-gpsr-2023-988-technical-file-skeleton.md) | Art. 9, 16, and 19 technical-file folder layout and Amazon.de listing check. | Before paying an EU Responsible Person hourly review fees. |
+| [`checklists/eu-battery-passport-2027-02-18-checklist.md`](checklists/eu-battery-passport-2027-02-18-checklist.md) | Annex XIII data fields and Chinese cell/pack supplier request items. | Before locking BOMs for LiFePO4, LMT, or >2 kWh packs. |
 
----
+## Regulatory Timeline (Primary Sources)
 
-## 8 Free Interactive Web Tools (No Signup Required)
+| Regulation | Primary Legal Text | Status / Key Date | China-Side Friction Point |
+| --- | --- | --- | --- |
+| EU GPSR | [Reg. (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj) (Art. 9, 16, 19) | Applicable since 13 Dec 2024 | Amazon.de suppresses ASINs for missing EU RP electronic addresses, SKU mismatches, or 1-page "Certificates of Compliance" lacking an ISO/IEC 17025 EN test report. |
+| EU PPWR | [Reg. (EU) 2025/40](https://eur-lex.europa.eu/eli/reg/2025/40/oj) | In force 11 Feb 2025; applies from 12 Aug 2026 | Packaging converters quote gross shipping weight instead of per-material tare grams, breaking [German LUCID](https://www.verpackungsregister.org/) filings and Annex VII files. |
+| EU CBAM | [Reg. (EU) 2023/956](https://eur-lex.europa.eu/eli/reg/2023/956/oj) (amended by [Reg. (EU) 2025/2083](https://eur-lex.europa.eu/eli/reg/2025/2083/oj)) | Definitive period from 1 Jan 2026 | EN 10204 3.1 mill test certs hold zero CO2 data. 50-tonne annual mass threshold applies; 2026 steel/aluminium covers direct and precursor emissions. |
+| UK CBAM | [GOV.UK CBAM Guidance](https://www.gov.uk/guidance/carbon-border-adjustment-mechanism) (Finance Act 2026) | Effective 1 Jan 2027 | Separate from EU CBAM. £50,000 rolling 12-month / 30-day forward customs-value threshold; initial scope covers direct and precursor emissions (indirect electricity deferred to at least 2029). |
+| EU Battery Reg | [Reg. (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) (Annex XIII) | Battery Passport mandatory from 18 Feb 2027 | Covers EV, LMT (e-bike/e-scooter), and industrial packs >2 kWh. Pack assemblers rarely hold upstream cell chemistry or carbon-footprint records unless asked pre-PO. |
 
-1. **[China Supplier USCC & Factory-vs-Trader Checker](https://zqdesk.trade/tools/china-supplier-check/)** — Validate 18-digit GB 32100-2015 Mod-31 USCC checksums and flag trading-company vs. OEM factory signals.
-2. **[EU GPSR (2023/988) Readiness Checker](https://zqdesk.trade/tools/eu-gpsr-checker/)** — Assess GPSR gaps for Amazon.de and EU direct-to-consumer sales.
-3. **[EU PPWR (2025/40) Compliance Studio](https://zqdesk.trade/eu-ppwr/)** — Check PPWR applicability and generate bilingual EN/CN packaging factory requests for Article 5 heavy-metal and PFAS declarations.
-4. **[EU Packaging EPR (Germany LUCID) & PPWR Cost & Risk Estimator](https://zqdesk.trade/tools/eu-packaging-ppwr-cost-estimator/)** — Estimate German LUCID dual-system annual fees and PPWR packaging risks across EU markets.
-5. **[EU Battery Passport (Feb 2027) Annex XIII Readiness Studio](https://zqdesk.trade/battery-passport/)** — Work through Annex XIII readiness and collect data from battery suppliers.
-6. **[EU GPSR Product & Packaging Label Text Generator](https://zqdesk.trade/tools/eu-ar-labeling-generator/)** — Generate English, German and French product identification, manufacturer, EU Responsible Person and safety warning text, with Chinese printing instructions.
-7. **[EU Battery Passport Readiness Score](https://zqdesk.trade/tools/eu-battery-passport-readiness-score/)** — Score readiness from 0 to 100, find missing Annex XIII data, and copy an English summary or a Chinese factory data request.
-8. **[EU CBAM China Factory Emissions Data Readiness Checker](https://zqdesk.trade/tools/eu-cbam-china-factory-checker/)** — Check 2026 EU CBAM scope and the 50-tonne annual threshold, and generate a Chinese-language emissions data request for steel, aluminium and other covered-goods suppliers.
+## 3 Copy-Paste Mandarin WeChat Verification Scripts
 
-## 15 Free Operational Guides & Field Playbooks
+Chinese factory sales reps rarely read long English compliance PDFs over email. Short Mandarin messages on WeChat get real answers fast. Each script below includes an English summary of what it asks and the evasive replies that flag a middleman.
 
-### China Supplier Vetting
-1. [How to Verify a China Supplier Before Wiring a Deposit](https://zqdesk.trade/guides/verify-china-supplier/)
-2. [China Factory vs. Trading Company: USCC & Business License Audit](https://zqdesk.trade/guides/china-factory-vs-trading-company-uscc/)
-3. [How to Spot a Fake Chinese Factory: 18-Digit USCC & Scam Verification Checklist](https://zqdesk.trade/guides/china-supplier-scam-uscc-verification-checklist/)
+### 1. GSXT USCC & Workshop Check (Unverified Alibaba / 1688 Leads)
 
-### EU GPSR & Amazon.de Compliance
-4. [EU GPSR & Amazon.de Compliance Checklist](https://zqdesk.trade/guides/eu-gpsr-amazon-de-checklist/)
-5. [Amazon.de GPSR Technical File Template Guide](https://zqdesk.trade/guides/amazon-de-gpsr-technical-file-template/)
-6. [EU Responsible Person (RP) Labeling Requirements](https://zqdesk.trade/guides/eu-responsible-person-labeling-requirements/)
-7. [Amazon.de GPSR Listing Suppressed? Emergency Remediation Playbook](https://zqdesk.trade/guides/amazon-de-gpsr-listing-suppressed-fix/)
+Use this before paying a deposit to a cold Alibaba or 1688 supplier (skip the date-stamped walkthrough video with established Tier-2 OEMs, or they'll just ignore you). Check the 18-digit USCC on [GSXT](https://www.gsxt.gov.cn/) and inspect the business scope (`经营范围`) for `生产` or `制造`. If it only lists `进出口`, `贸易`, or `销售`, it's a trading company.
 
-### EU PPWR & Packaging EPR (Germany LUCID)
-8. [EU PPWR Annex VII Technical Documentation & Annex VIII Declaration of Conformity Guide](https://zqdesk.trade/guides/eu-ppwr-annex-vii-technical-documentation/)
-9. [Amazon.de EPR Packaging (LUCID) & EU PPWR 2026 Dual-Compliance Guide](https://zqdesk.trade/guides/amazon-de-epr-packaging-lucid-ppwr-2026/)
+Practical catch: `gsxt.gov.cn` routinely geoblocks non-Mainland IPs and throws Chinese character CAPTCHAs. If it won't load from abroad, ask a Mainland contact to pull it, or request a full-page timestamped extract from Qichacha (`企查查`) or Tianyancha (`天眼查`) alongside the license photo.
 
-### EU Battery Passport (Feb 18, 2027 Deadline)
-10. [EU Battery Passport 2027: Collecting Annex XIII Data from Chinese Suppliers](https://zqdesk.trade/guides/eu-battery-passport-2027-chinese-supplier-data/)
-11. [EU Battery Passport Annex XIII JSON & CSV Field Reference](https://zqdesk.trade/guides/eu-battery-passport-annex-xiii-json-csv-fields/)
-12. [EU Battery Passport for E-Bike & LMT Importers: Chinese Cell & Pack Data](https://zqdesk.trade/guides/eu-battery-passport-lmt-ebike-chinese-cell-data/)
-13. [EU Battery Passport for >2 kWh Industrial, Marine, RV & Solar LiFePO4 Batteries](https://zqdesk.trade/guides/eu-battery-passport-industrial-lifepo4-marine-rv-2kwh/)
+```text
+你好，下单前我们财务和合规部门需要核对三项基础资料，麻烦发一下：
+1. 贵司最新《营业执照》完整清晰照片（能看清18位统一社会信用代码和经营范围）；
+2. 收款对公账户名称是否与营业执照抬头完全一致？若走香港离岸账户，请说明两家公司关系；
+3. 麻烦拍一段10秒左右现场小视频：从工厂大门厂牌走进生产车间，镜头里带一下当天日期（纸条或手机时间都可以）。
+资料核对没问题我们就推进样品/合同，谢谢配合。
+```
 
-### EU CBAM (Definitive Regime since Jan 1, 2026)
-14. [EU CBAM for Chinese Steel, Aluminium & Fasteners: Supplier Emissions Data Guide](https://zqdesk.trade/guides/eu-cbam-china-steel-aluminium-fasteners-supplier-data/)
-15. [EU CBAM for Chinese Aluminium Extrusions (CN 7604): Precursor Billet & Factory Emissions Data Guide](https://zqdesk.trade/guides/eu-cbam-china-aluminium-extrusions-cn-7604-supplier-data/)
+- What it asks: (1) full clear photo of the latest business license showing the 18-digit USCC and business scope, (2) whether the receiving bank account matches the license entity (or proof of relationship if using a Hong Kong offshore account), (3) a 10-second uncut clip walking from the factory gate sign into the workshop with today's date visible.
+- Red-flag replies: Sending a cropped license that hides `经营范围`, claiming "factory confidentiality" to dodge a 10-second gate-to-floor clip, or pushing an unrelated HK shell bank account with no shareholding link.
 
-## 5 Free Bilingual Starter CSV Templates (English / 中文)
+### 2. Amazon.de EN Test Report & Per-Material Packaging Tare Weight
 
-All five templates are free to download without signup. They use UTF-8 with BOM so Chinese characters display correctly in Microsoft Excel.
+Use this when a supplier sends a generic 1-page CoC from a non-accredited Shenzhen agency without the underlying ISO/IEC 17025 EN test report, or only quotes carton gross weight.
 
-| Template | What to collect from your factory |
-| --- | --- |
-| [EU PPWR Annex VII/VIII & German LUCID Packaging Checklist CSV](https://zqdesk.trade/downloads/zqdesk-eu-ppwr-annex-vii-packaging-checklist-template.csv) | 16 checks covering technical documentation, declarations of conformity, heavy metals, PFAS, recycled content, empty space, sorting labels and German packaging weight reporting |
-| [EU Battery Passport Annex XIII Starter CSV](https://zqdesk.trade/downloads/zqdesk-eu-battery-passport-annex-xiii-starter-template.csv) | 18 starter fields for battery cell and pack suppliers |
-| [EU GPSR & Amazon.de Label Checklist CSV](https://zqdesk.trade/downloads/zqdesk-eu-gpsr-amazon-de-label-checklist-template.csv) | 16 checks for product labels, factory artwork and Amazon.de listings |
-| [China Supplier USCC Vetting Checklist CSV](https://zqdesk.trade/downloads/zqdesk-china-supplier-uscc-vetting-checklist-template.csv) | 16 checks covering USCC and registry status, factory-versus-trader signals, production sites, bank account matching and supplier certificates |
-| [EU CBAM China Factory Emissions Request CSV](https://zqdesk.trade/downloads/zqdesk-eu-cbam-china-factory-emissions-request-template.csv) | 16 fields covering supplier identity, CN codes, production installations, production routes, direct emissions and upstream precursors |
+Note on EU PPWR (applying since 12 Aug 2026): Article 5(4) heavy-metal caps (100 mg/kg) apply to all packaging, while Article 5(5) PFAS limits apply specifically to food-contact packaging. Don't demand a food-contact PFAS declaration from a plain carton converter unless your SKU touches food.
 
-## Samples, Partners & Services
+```text
+你好，这批货要上德国亚马逊（Amazon.de），合规审核很严，麻烦帮忙确认两件事：
+1. 检测报告：我们需要具备ISO/IEC 17025资质的第三方实验室出具的完整英文EN测试报告（带报告编号和实验室官网可查链接），不能只给一页CE声明或非认可机构证书。报告上的产品型号/SKU必须和外箱及本体铭牌一致。
+2. 包装分材质克重（德国LUCID和欧盟PPWR用）：请不要只报毛重，麻烦按单个SKU拆开称一下纯包装皮重（单位：克）：
+   - 瓦楞纸箱/彩盒：___ g
+   - PE塑料袋/气泡袋：___ g
+   - 珍珠棉(EPE)/吸塑内托：___ g
+   - 说明书/纸卡：___ g
+这两项确认好我们就能锁包装规格，辛苦核一下。
+```
 
-- **[Free Samples & File Inventories](https://zqdesk.trade/samples/)** — Download 3 ungated, sanitized 2-page PDF sample reports (China Supplier Verification Report, EU GPSR Technical File Pre-Check & EU CBAM China Factory Pre-Verification Preview) and all 5 bilingual starter CSVs, and inspect the file inventory of each digital kit.
-- **[China Supplier Verification Report — PDF Preview #1](https://zqdesk.trade/downloads/Sample_China_Supplier_Verification_Report_ZQDesk.pdf)**
-- **[EU GPSR Technical File Pre-Check — PDF Preview #2](https://zqdesk.trade/downloads/Sample_EU_GPSR_Technical_File_PreCheck_ZQDesk.pdf)**
-- **[EU CBAM China Factory Sample — PDF Preview #3](https://zqdesk.trade/downloads/zqdesk-cbam-china-factory-sample-preview.pdf)** — Illustrative 2-page preview of Chinese supplier USCC checks and pre-verification emissions data collection, using fictional example data only.
-- **[Partner Program](https://zqdesk.trade/partners/)** — Referral and white-label client onboarding for EU Authorized Representatives, German LUCID/EPR agencies, Amazon.de FBA prep centers, and compliance consultants.
-- **[Agency & Multi-SKU EU Compliance Retainers](https://zqdesk.trade/services/agency-retainer/)** — $299 72-hour 5-ASIN sprint, $599/month white-label agency desk, and $1,299/month brand compliance monitoring.
-- **[All 5 Digital Documentation Kits ($29–$99)](https://zqdesk.trade/digital-kits/)** — Editable Excel/CSV trackers, PDF playbooks, JSON schemas, and bilingual factory request scripts.
-- **[Done-For-You Micro-Audits](https://zqdesk.trade/services/fast-audit/)** — USCC supplier checks, Amazon.de GPSR & PPWR gap audits, and Battery Passport data-bridge services.
+- What it asks: (1) full English EN test report from an ISO/IEC 17025 lab with report number and online verification link (matching the SKU/model on the product and outer carton), (2) net packaging tare weight per SKU in grams split across corrugated box, PE/bubble bag, EPE foam/blister tray, and paper insert.
+- Red-flag replies: Saying "our CE works for all European customers" while refusing to show the report number, sending a report under a different model code, or replying with a single gross carton weight in kilograms.
 
----
+### 3. LiFePO4 Cell UN 38.3 & EU Battery Passport (Annex XIII) Pre-Check
 
-## Scope, AI Disclosure & License
+Pack assemblers often buy bare cells from upstream makers like EVE, CATL, REPT, or Gotion and don't keep Annex XIII fields on file. Send this before locking the BOM for any EV, e-bike/LMT, or >2 kWh industrial pack shipping to the EU ahead of 18 Feb 2027.
 
-- **Non-Legal Operational Scope:** All checklists in this repository are provided for **general operational and documentation-preparation reference only**. They do **not** constitute legal advice, laboratory conformity certification, customs brokerage, EU-accredited CBAM verification, or EU Authorized Representative (AR) / Responsible Person services. ZQDesk's CBAM support is limited to pre-verification bilingual Chinese-factory emissions data collection and USCC verification; actual emissions values require an independent accredited verifier. Verify regulatory requirements with qualified legal counsel, accredited testing laboratories, or your appointed EU Responsible Person.
-- **AI Disclosure:** ZQDesk uses AI and digital research tools in production.
-- **License:** The contents of this repository are released exclusively under the [MIT License](LICENSE), Copyright (c) 2026 ZQDesk. Contributions and regulatory-reference fixes via Pull Request are welcome. Separately linked paid products are not part of this repository.
+```text
+你好，这款磷酸铁锂（LiFePO4）电池包计划出口欧盟，需提前按欧盟电池法规 (EU) 2023/1542 附录XIII（2027年2月18日强制电池护照）备档，麻烦确认贵司能否提供以下电芯与整包资料：
+1. 电芯原厂品牌与具体型号（如亿纬/宁德/瑞浦等），以及对应的UN 38.3测试摘要和电芯规格书（Datasheet）；
+2. 整包核心参数：电芯化学体系、额定容量（Ah/Wh）、标称电压、以及80% SoH下的循环寿命测试条件与次数；
+3. 上游电芯厂目前是否已有碳足迹测算基础数据或再生材料比例说明（没有的话请如实告知，我们提前做备选方案）。
+麻烦按实际能提供的项回复一下，谢谢。
+```
+
+- What it asks: (1) upstream cell brand/model plus UN 38.3 test summary and cell datasheet, (2) pack chemistry, rated capacity (Ah/Wh), nominal voltage, and cycle-life test conditions/count at 80% SoH, (3) honest confirmation of whether the cell maker has carbon-footprint or recycled-content data ready.
+- Red-flag replies: Saying "Grade-A cells" without naming the cell maker or model code, or promising "full EU compliance" while being unable to send a standard UN 38.3 test summary.
+
+## Inline Pre-PO Check: EU & UK CBAM (Steel, Aluminium, Fasteners)
+
+- Map the supplier's 10-digit China HS code to the exact EU/UK 8-digit CN code first (e.g. CN 7318 fasteners fall in scope, while some adjacent hardware codes don't).
+- Check whether your annual volume crosses the EU 50-tonne mass threshold or the UK £50,000 rolling 12-month / 30-day forward customs-value threshold.
+- Confirm before paying a deposit that the actual smelting or rolling mill (not a trading shell) can supply production-route and precursor emissions data, since EN 10204 3.1 mill test certs contain zero CO2 fields.
+
+## Scope, Boundaries & Contributions
+
+These checklists and WeChat scripts are operational references for sourcing and documentation prep. They aren't legal advice, accredited lab testing, customs brokerage, EU-accredited CBAM verification, or EU Authorized Representative / Responsible Person services. Confirm statutory obligations with qualified EU/UK counsel, an accredited lab, or your appointed EU Responsible Person.
+
+Spot an outdated EUR-Lex citation, a CN code edge case, or a sharper Mandarin prompt? Issues and PRs (including standalone Markdown files for CBAM or PPWR) are welcome.
+
+<details>
+<summary>Optional: 4 redacted sample PDFs (hosted externally to keep binaries out of git, direct links, no signup)</summary>
+
+- [China Supplier USCC Verification Sample (PDF)](https://zqdesk.trade/downloads/Sample_China_Supplier_Verification_Report_ZQDesk.pdf)
+- [EU GPSR Technical File Pre-Check Sample (PDF)](https://zqdesk.trade/downloads/Sample_EU_GPSR_Technical_File_PreCheck_ZQDesk.pdf)
+- [EU Battery Passport Annex XIII Sample (PDF)](https://zqdesk.trade/downloads/Sample_EU_Battery_Passport_Annex_XIII_Redacted_ZQDesk.pdf)
+- [EU CBAM China Factory Emissions Preview (PDF)](https://zqdesk.trade/downloads/zqdesk-cbam-china-factory-sample-preview.pdf)
+
+</details>
+
+Maintained by Ziqian Wang ([ZQDesk](https://zqdesk.trade/)). Licensed under the [MIT License](LICENSE).
+
+*Note: AI tools were used for translation checks and copy edits.*

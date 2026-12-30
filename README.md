@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-Plain-text field checklists and Mandarin WeChat verification scripts for EU and UK importers buying from Chinese factories (the USCC and workshop scripts also work for US or Australian buyers).
+Plain-text field checklists and Mandarin WeChat verification scripts for EU and UK importers buying from Chinese factories.
 
 I'm Ziqian Wang, based in Beijing. I keep my working notes here so importers don't learn China-side compliance traps the hard way after wiring a deposit. All Markdown files in this repo are MIT-licensed and work offline.
 
@@ -21,21 +21,21 @@ I'm Ziqian Wang, based in Beijing. I keep my working notes here so importers don
 
 | Regulation | Primary Legal Text | Status / Key Date | China-Side Friction Point |
 | --- | --- | --- | --- |
-| EU GPSR | [Reg. (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj) (Art. 9, 16, 19) | Applicable since 13 Dec 2024 | Amazon.de suppresses ASINs for missing EU RP electronic addresses, SKU mismatches, or 1-page "Certificates of Compliance" lacking an ISO/IEC 17025 EN test report. |
-| EU PPWR | [Reg. (EU) 2025/40](https://eur-lex.europa.eu/eli/reg/2025/40/oj) | In force 11 Feb 2025; applies from 12 Aug 2026 | Packaging converters quote gross shipping weight instead of per-material tare grams, breaking [German LUCID](https://www.verpackungsregister.org/) filings and Annex VII files. |
-| EU CBAM | [Reg. (EU) 2023/956](https://eur-lex.europa.eu/eli/reg/2023/956/oj) (amended by [Reg. (EU) 2025/2083](https://eur-lex.europa.eu/eli/reg/2025/2083/oj)) | Definitive period from 1 Jan 2026 | EN 10204 3.1 mill test certs hold zero CO2 data. 50-tonne annual mass threshold applies; 2026 steel/aluminium covers direct and precursor emissions. |
-| UK CBAM | [GOV.UK CBAM Guidance](https://www.gov.uk/guidance/carbon-border-adjustment-mechanism) (Finance Act 2026) | Effective 1 Jan 2027 | Separate from EU CBAM. £50,000 rolling 12-month / 30-day forward customs-value threshold; initial scope covers direct and precursor emissions (indirect electricity deferred to at least 2029). |
-| EU Battery Reg | [Reg. (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) (Annex XIII) | Battery Passport mandatory from 18 Feb 2027 | Covers EV, LMT (e-bike/e-scooter), and industrial packs >2 kWh. Pack assemblers rarely hold upstream cell chemistry or carbon-footprint records unless asked pre-PO. |
+| EU GPSR | [Reg. (EU) 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj) (Art. 9, 16, 19) | Applicable since 13 Dec 2024 | Amazon.de blocks ASINs for missing EU RP electronic addresses, SKU mismatches, or 1-page CoCs without an ISO/IEC 17025 EN test report. |
+| EU PPWR | [Reg. (EU) 2025/40](https://eur-lex.europa.eu/eli/reg/2025/40/oj) | In force 11 Feb 2025. Applies from 12 Aug 2026 | Packaging converters quote gross weight instead of per-material tare grams. That breaks [German LUCID](https://www.verpackungsregister.org/) and Annex VII files. |
+| EU CBAM | [Reg. (EU) 2023/956](https://eur-lex.europa.eu/eli/reg/2023/956/oj) (amended by [Reg. (EU) 2025/2083](https://eur-lex.europa.eu/eli/reg/2025/2083/oj)) | Definitive period from 1 Jan 2026 | EN 10204 3.1 mill certs have zero CO2 data. 50-tonne mass threshold applies. 2026 steel/aluminium covers direct and precursor emissions. |
+| UK CBAM | [GOV.UK CBAM Guidance](https://www.gov.uk/guidance/carbon-border-adjustment-mechanism) (Finance Act 2026) | Effective 1 Jan 2027 | Separate from EU CBAM. £50,000 rolling 12-month / 30-day forward customs-value threshold. Covers direct and precursor emissions (indirect electricity deferred to 2029+). |
+| EU Battery Reg | [Reg. (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj) (Annex XIII) | Battery Passport mandatory from 18 Feb 2027 | Covers EV, LMT (e-bike/e-scooter), and industrial packs >2 kWh. Pack assemblers rarely hold upstream cell records unless asked pre-PO. |
 
-## 3 Copy-Paste Mandarin WeChat Verification Scripts
+## Copy-Paste Mandarin WeChat Verification Scripts
 
-Chinese factory sales reps rarely read long English compliance PDFs over email. Short Mandarin messages on WeChat get real answers fast. Each script below includes an English summary of what it asks and the evasive replies that flag a middleman.
+Chinese factory sales reps rarely read long English compliance PDFs over email. Short Mandarin messages on WeChat get real answers fast. Each script includes an English summary and the evasive replies that flag a middleman.
 
 ### 1. GSXT USCC & Workshop Check (Unverified Alibaba / 1688 Leads)
 
-Use this before paying a deposit to a cold Alibaba or 1688 supplier (skip the date-stamped walkthrough video with established Tier-2 OEMs, or they'll just ignore you). Check the 18-digit USCC on [GSXT](https://www.gsxt.gov.cn/) and inspect the business scope (`经营范围`) for `生产` or `制造`. If it only lists `进出口`, `贸易`, or `销售`, it's a trading company.
+Use this before paying a deposit to a cold Alibaba or 1688 lead. Skip the date-stamped video demand with established Tier-2 OEMs, or they'll just ignore you. Check the 18-digit USCC on [GSXT](https://www.gsxt.gov.cn/) and inspect the business scope (`经营范围`) for `生产` or `制造`. If it only lists `进出口`, `贸易`, or `销售`, it's a trading company.
 
-Practical catch: `gsxt.gov.cn` routinely geoblocks non-Mainland IPs and throws Chinese character CAPTCHAs. If it won't load from abroad, ask a Mainland contact to pull it, or request a full-page timestamped extract from Qichacha (`企查查`) or Tianyancha (`天眼查`) alongside the license photo.
+Practical catch: `gsxt.gov.cn` routinely geoblocks non-Mainland IPs and throws Chinese CAPTCHAs. If it won't load from abroad, ask a Mainland contact to pull it. You can also request a full-page timestamped extract from Qichacha (`企查查`) or Tianyancha (`天眼查`) alongside the license photo.
 
 ```text
 你好，下单前我们财务和合规部门需要核对三项基础资料，麻烦发一下：
@@ -45,14 +45,14 @@ Practical catch: `gsxt.gov.cn` routinely geoblocks non-Mainland IPs and throws C
 资料核对没问题我们就推进样品/合同，谢谢配合。
 ```
 
-- What it asks: (1) full clear photo of the latest business license showing the 18-digit USCC and business scope, (2) whether the receiving bank account matches the license entity (or proof of relationship if using a Hong Kong offshore account), (3) a 10-second uncut clip walking from the factory gate sign into the workshop with today's date visible.
-- Red-flag replies: Sending a cropped license that hides `经营范围`, claiming "factory confidentiality" to dodge a 10-second gate-to-floor clip, or pushing an unrelated HK shell bank account with no shareholding link.
+- What it asks: Full business license photo showing the 18-digit USCC and business scope. Confirmation that the bank account matches the license entity (or shareholding proof for a Hong Kong offshore account). A 10-second uncut clip walking from the gate signboard into the workshop with today's date visible.
+- Red-flag replies: Cropping `经营范围` out of the license photo. Claiming "confidentiality" to dodge the 10-second clip. Filming a gate signboard (`厂牌`) whose Chinese company name doesn't match the `名称` on the business license (a classic trader trick using a partner factory). Pushing an unrelated HK shell bank account.
 
 ### 2. Amazon.de EN Test Report & Per-Material Packaging Tare Weight
 
-Use this when a supplier sends a generic 1-page CoC from a non-accredited Shenzhen agency without the underlying ISO/IEC 17025 EN test report, or only quotes carton gross weight.
+Use this when a supplier sends a generic 1-page CoC from a non-accredited Shenzhen agency without the ISO/IEC 17025 EN test report. It also fixes the gross-weight trap.
 
-Note on EU PPWR (applying since 12 Aug 2026): Article 5(4) heavy-metal caps (100 mg/kg) apply to all packaging, while Article 5(5) PFAS limits apply specifically to food-contact packaging. Don't demand a food-contact PFAS declaration from a plain carton converter unless your SKU touches food.
+Note on EU PPWR (applying since 12 Aug 2026): Article 5(4) heavy-metal caps (100 mg/kg) apply to all packaging. Article 5(5) PFAS limits apply specifically to food-contact packaging. Don't demand a food-contact PFAS declaration from a plain carton converter unless your SKU touches food.
 
 ```text
 你好，这批货要上德国亚马逊（Amazon.de），合规审核很严，麻烦帮忙确认两件事：
@@ -65,12 +65,12 @@ Note on EU PPWR (applying since 12 Aug 2026): Article 5(4) heavy-metal caps (100
 这两项确认好我们就能锁包装规格，辛苦核一下。
 ```
 
-- What it asks: (1) full English EN test report from an ISO/IEC 17025 lab with report number and online verification link (matching the SKU/model on the product and outer carton), (2) net packaging tare weight per SKU in grams split across corrugated box, PE/bubble bag, EPE foam/blister tray, and paper insert.
-- Red-flag replies: Saying "our CE works for all European customers" while refusing to show the report number, sending a report under a different model code, or replying with a single gross carton weight in kilograms.
+- What it asks: Full English EN test report from an ISO/IEC 17025 lab with report number and online lookup link, matching the SKU on the product and outer carton. Net packaging tare weight per SKU in grams split by corrugated box, PE/bubble bag, EPE foam/tray, and paper insert.
+- Red-flag replies: Claiming "this CE works for all European buyers" while hiding the report number. Sending a report under a different model code. Replying with one gross carton weight in kilograms.
 
 ### 3. LiFePO4 Cell UN 38.3 & EU Battery Passport (Annex XIII) Pre-Check
 
-Pack assemblers often buy bare cells from upstream makers like EVE, CATL, REPT, or Gotion and don't keep Annex XIII fields on file. Send this before locking the BOM for any EV, e-bike/LMT, or >2 kWh industrial pack shipping to the EU ahead of 18 Feb 2027.
+Pack assemblers often buy bare cells from upstream makers like EVE, CATL, REPT, or Gotion. They rarely keep Annex XIII fields on file. Send this before locking the BOM for any EV, e-bike/LMT, or >2 kWh industrial pack shipping to the EU ahead of 18 Feb 2027.
 
 ```text
 你好，这款磷酸铁锂（LiFePO4）电池包计划出口欧盟，需提前按欧盟电池法规 (EU) 2023/1542 附录XIII（2027年2月18日强制电池护照）备档，麻烦确认贵司能否提供以下电芯与整包资料：
@@ -80,23 +80,31 @@ Pack assemblers often buy bare cells from upstream makers like EVE, CATL, REPT, 
 麻烦按实际能提供的项回复一下，谢谢。
 ```
 
-- What it asks: (1) upstream cell brand/model plus UN 38.3 test summary and cell datasheet, (2) pack chemistry, rated capacity (Ah/Wh), nominal voltage, and cycle-life test conditions/count at 80% SoH, (3) honest confirmation of whether the cell maker has carbon-footprint or recycled-content data ready.
-- Red-flag replies: Saying "Grade-A cells" without naming the cell maker or model code, or promising "full EU compliance" while being unable to send a standard UN 38.3 test summary.
+- What it asks: Upstream cell brand/model plus UN 38.3 test summary and datasheet. Pack chemistry, rated capacity (Ah/Wh), nominal voltage, and cycle-life test conditions at 80% SoH. Honest status on whether the cell maker holds carbon-footprint or recycled-content data.
+- Red-flag replies: Saying "Grade-A cells" without naming the cell maker or model code. Promising "full EU compliance" while unable to send a standard UN 38.3 test summary.
 
-## Inline Pre-PO Check: EU & UK CBAM (Steel, Aluminium, Fasteners)
+### 4. EU & UK CBAM Mill Emissions Pre-Check (Steel, Aluminium, Fasteners)
 
-- Map the supplier's 10-digit China HS code to the exact EU/UK 8-digit CN code first (e.g. CN 7318 fasteners fall in scope, while some adjacent hardware codes don't).
-- Check whether your annual volume crosses the EU 50-tonne mass threshold or the UK £50,000 rolling 12-month / 30-day forward customs-value threshold.
-- Confirm before paying a deposit that the actual smelting or rolling mill (not a trading shell) can supply production-route and precursor emissions data, since EN 10204 3.1 mill test certs contain zero CO2 fields.
+Map your supplier's 10-digit China HS code to the exact EU/UK 8-digit CN code first (e.g. CN 7318 fasteners fall in scope, while some adjacent hardware codes don't). Confirm whether your annual volume crosses the EU 50-tonne mass threshold or the UK £50,000 threshold (effective 1 Jan 2027). Send this before paying a deposit so you know whether the actual mill can supply emissions data.
+
+```text
+你好，这批钢铁/铝材/紧固件要发往欧盟/英国，涉及CBAM碳边境申报（欧盟已进入正式期，英国2027年1月1日生效），普通3.1材质单里没有碳排放数据。下单前麻烦确认两件事：
+1. 这批货对应的实际冶炼/轧制钢厂或铝厂全称是什么？
+2. 上游钢厂/铝厂能否配合提供生产工艺路线（如高炉/电弧炉）及直接与前体排放基础数据？如目前只走默认排放值，也请如实说明，我们提前算成本。
+谢谢配合。
+```
+
+- What it asks: Full legal name of the actual smelting or rolling mill behind the order. Whether that mill can supply production-route (e.g. BF-BOF vs EAF) and direct/precursor emissions records beyond a standard EN 10204 3.1 MTC.
+- Red-flag replies: Insisting an EN 10204 3.1 MTC is "already enough for European customs." Refusing to disclose the upstream mill name because they're a trading shell.
 
 ## Scope, Boundaries & Contributions
 
 These checklists and WeChat scripts are operational references for sourcing and documentation prep. They aren't legal advice, accredited lab testing, customs brokerage, EU-accredited CBAM verification, or EU Authorized Representative / Responsible Person services. Confirm statutory obligations with qualified EU/UK counsel, an accredited lab, or your appointed EU Responsible Person.
 
-Spot an outdated EUR-Lex citation, a CN code edge case, or a sharper Mandarin prompt? Issues and PRs (including standalone Markdown files for CBAM or PPWR) are welcome.
+Spot an outdated EUR-Lex citation, a CN code edge case, or a sharper Mandarin prompt? Issues and PRs (including standalone Markdown checklists for CBAM or PPWR) are welcome.
 
 <details>
-<summary>Optional: 4 redacted sample PDFs (hosted externally to keep binaries out of git, direct links, no signup)</summary>
+<summary>Optional: 4 redacted reference PDFs (hosted externally to keep binaries out of git, direct links, no signup)</summary>
 
 - [China Supplier USCC Verification Sample (PDF)](https://zqdesk.trade/downloads/Sample_China_Supplier_Verification_Report_ZQDesk.pdf)
 - [EU GPSR Technical File Pre-Check Sample (PDF)](https://zqdesk.trade/downloads/Sample_EU_GPSR_Technical_File_PreCheck_ZQDesk.pdf)
@@ -107,4 +115,4 @@ Spot an outdated EUR-Lex citation, a CN code edge case, or a sharper Mandarin pr
 
 Maintained by Ziqian Wang ([ZQDesk](https://zqdesk.trade/)). Licensed under the [MIT License](LICENSE).
 
-*Note: AI tools were used for translation checks and copy edits.*
+*Disclosure: AI tools assist with drafting and translation checks.*
